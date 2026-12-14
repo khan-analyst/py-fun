@@ -1,7 +1,5 @@
 import unittest
-
-from src.collections.collection_impl import Collection
-
+from . import Collection
 
 class TestCollection(unittest.TestCase):
 

@@ -1,6 +1,7 @@
 try:
     # attempt to import class 'Collection' from the implementation module
-    from .collection_impl import Collection
+    # 'type: ignore' avoids VSCode marking if module is not present
+    from .collection_impl import Collection # type: ignore
 
 except ImportError:
     # no implementation module is present, import from the default module
