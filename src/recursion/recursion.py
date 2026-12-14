@@ -45,8 +45,9 @@ class Recursion:
         - input: n=8
         - output: 21
         """
-        # your code
-        return 0
+        if _n < 2:
+            return _n
+        return self.fib(_n - 1) + self.fib(_n - 2)
 
 
     def fib_memo(self, _n, memo=None) -> int:
