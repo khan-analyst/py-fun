@@ -56,8 +56,14 @@ class Recursion:
         - input: n=8
         - output: 21
         """
-        # your code
-        return 0
+        if memo is None:
+            memo = {}
+        if _n < 2:
+            return _n
+        if _n in memo:
+            return memo[_n]
+        memo[_n] = self.fib_memo(_n - 1, memo) + self.fib_memo(_n - 2, memo)
+        return memo[_n]
 
 
     def fib_gen(self, _n):
