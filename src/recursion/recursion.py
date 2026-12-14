@@ -128,8 +128,12 @@ class Recursion:
         """
         Return list of indexes of adjacent numbers in _numbers.
         """
-        # your code
-        return []
+        if len(_numbers) < 2:
+            return []
+        rest = self.find_adjacent(pair, _numbers[1:], _i + 1)
+        if _numbers[:2] == pair:
+            return [_i] + rest
+        return rest
 
 
     def find_pairs(self, n, _numbers) -> list:

@@ -13,7 +13,7 @@ def main():
          3,      # Challenge 3, Permutation
          4,      # Challenge 4, Powerset
          5,      # Challenge 5, Finding matches, find()
-        # 51,     # Challenge 5.1, find_adjacent() pairs
+         51,     # Challenge 5.1, find_adjacent() pairs
         # 52,     # Challenge 5.2, find_pairs() that add to n
         # 6,      # Challenge 6, Find all combinations that add to n
         # 61,     # Challenge 6.1, Find all in medium set
