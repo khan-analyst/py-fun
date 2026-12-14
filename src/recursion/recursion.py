@@ -114,8 +114,14 @@ class Recursion:
         """
         Return list of elements n for which match_func(n) evaluates True.
         """
-        # your code
-        return []
+        if not _numbers:
+            return []
+        n1 = _numbers[0]
+        r = _numbers[1:]
+        rest = self.find(r, match_func)
+        if match_func(n1):
+            return [n1] + rest
+        return rest
 
 
     def find_adjacent(self, pair, _numbers, _i=0) -> list:
