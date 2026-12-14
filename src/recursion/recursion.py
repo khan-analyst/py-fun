@@ -102,8 +102,12 @@ class Recursion:
         - input: [1, 2, 3]
         - output: powerset, [[], [1], [2], [1, 2], [3], [1, 3], [2, 3], [1, 2, 3]]
         """
-        # your code
-        return []
+        if not _numbers:
+            return [[]]
+        n1 = _numbers[0]
+        r = _numbers[1:]
+        p = self.pset(r)
+        return p + [[n1] + s for s in p]
 
 
     def find(self, _numbers, match_func) -> list:
