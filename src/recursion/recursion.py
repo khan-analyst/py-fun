@@ -157,5 +157,14 @@ class Recursion:
         Return all combinations of numbers in _numbers that add to n,
         (any pair, any order, no duplicates).
         """
-        # your code
-        return []
+        if n <= 0 or not _numbers:
+            return []
+        n1 = _numbers[0]
+        r = _numbers[1:]
+        res = []
+        if n1 == n:
+            res.append([n1])
+        elif n1 < n:
+            res += [[n1] + s for s in self.find_all_sums(n - n1, r)]
+        res += self.find_all_sums(n, r)
+        return res
