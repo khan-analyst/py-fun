@@ -85,8 +85,15 @@ class Recursion:
         - input: [1, 2, 3]
         - output: [[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]]
         """
-        # your code
-        return []
+        if len(_numbers) <= 1:
+            return [_numbers]
+        res = []
+        for i in range(len(_numbers)):
+            n1 = _numbers[i]
+            r = _numbers[:i] + _numbers[i+1:]
+            for p in self.perm(r):
+                res.append([n1] + p)
+        return res
 
 
     def pset(self, _numbers) -> list:

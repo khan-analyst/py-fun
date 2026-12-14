@@ -10,7 +10,7 @@ def main():
          2,      # Challenge 2, Fibonacci numbers
          21,     # Challenge 2.1, fig_gen()
          22,     # Challenge 2.2, memoization, fib(60), fib(90)
-        # 3,      # Challenge 3, Permutation
+         3,      # Challenge 3, Permutation
         # 4,      # Challenge 4, Powerset
         # 5,      # Challenge 5, Finding matches, find()
         # 51,     # Challenge 5.1, find_adjacent() pairs
