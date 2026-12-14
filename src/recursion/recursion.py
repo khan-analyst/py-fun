@@ -141,8 +141,15 @@ class Recursion:
         Return list of pairs from _numbers that add to n,
         any pair, any order, no duplicates.
         """
-        # your code
-        return []
+        if len(_numbers) < 2:
+            return []
+        n1 = _numbers[0]
+        r = _numbers[1:]
+        rest = self.find_pairs(n, r)
+        pair = sorted([n1, n - n1])
+        if (n - n1) in r and pair not in rest:
+            return [pair] + rest
+        return rest
 
 
     def find_all_sums(self, n, _numbers) -> list:
