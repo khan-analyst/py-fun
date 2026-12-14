@@ -32,8 +32,11 @@ class Recursion:
         3. Invoke `sum(r)` recursively on the remaining list.
         4. Combine the result for the sub-problem with the first number `n1`: `return n1 + sum(r)`.
         """
-        # your code
-        return 0
+        if not _numbers:
+            return 0
+        n1 = _numbers[0]
+        r = _numbers[1:]
+        return n1 + self.sum(r)
 
 
     def fib(self, _n) -> int:
